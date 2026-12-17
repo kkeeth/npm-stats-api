@@ -35,6 +35,7 @@
     "dev": "pnpm build --watch",
     "build": "rollup --config rollup.config.ts --configPlugin typescript",
     "format": "prettier --write 'test/*'",
+    "typecheck": "tsc --noEmit",
     "test": "jest ./test/*",
     "prepare": "husky"
   },
