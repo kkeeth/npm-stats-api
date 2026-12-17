@@ -13,11 +13,6 @@
     "superagent": "^10.0.0"
   },
   "devDependencies": {
-    "@babel/core": "7.29.19",
-    "@babel/preset-env": "7.29.17",
-    "@rollup/plugin-babel": "^7.0.0",
-    "@rollup/plugin-commonjs": "^29.0.0",
-    "@rollup/plugin-typescript": "^12.0.0",
     "@swc/core": "^1.16.31",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30.0.0",
@@ -27,13 +22,12 @@
     "husky": "9.1.7",
     "jest": "30.5.0",
     "prettier": "3.10.3",
-    "rollup": "^4.0.0",
-    "tslib": "^2.4.1",
+    "rolldown": "^1.5.0",
     "typescript": "^7.0.0"
   },
   "scripts": {
     "dev": "pnpm build --watch",
-    "build": "rollup --config rollup.config.ts --configPlugin typescript",
+    "build": "rolldown --config rolldown.config.ts",
     "format": "prettier --write 'test/*'",
     "typecheck": "tsc --noEmit",
     "test": "jest ./test/*",
