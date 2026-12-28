@@ -13,14 +13,11 @@
     "superagent": "^10.0.0"
   },
   "devDependencies": {
-    "@swc/core": "^1.16.31",
-    "@swc/jest": "^0.2.39",
-    "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.12",
     "@types/request": "^2.48.8",
     "@types/superagent": "^8.0.0",
     "babel": "6.23.0",
     "husky": "9.1.7",
-    "jest": "30.5.0",
     "prettier": "3.10.3",
     "rolldown": "^1.5.0",
     "typescript": "^7.0.0"
@@ -30,7 +27,7 @@
     "build": "rolldown --config rolldown.config.ts",
     "format": "prettier --write 'test/*'",
     "typecheck": "tsc --noEmit",
-    "test": "jest ./test/*",
+    "test": "node --test \"test/**/*.test.ts\"",
     "prepare": "husky"
   },
   "ava": {
